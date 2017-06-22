@@ -5,6 +5,7 @@ Docker folder:
 
 contains the Docker file needed to build the image
 builds version 5.4.1.16 of the controller, if you need this changed you can change it inside the Dockerfile
+
 docker build -t unifi-5.4.16-v024 .
 
 Kubernetes folder:
